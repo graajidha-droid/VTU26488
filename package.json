@@ -1,0 +1,14 @@
+{
+  "name": "vtu26488-afford",
+  "version": "1.0.0",
+  "description": "Affordmed Campus Notification Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node stage6/priority_inbox.js"
+  },
+  "dependencies": {
+    "winston": "^3.11.0",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5"
+  }
+}
